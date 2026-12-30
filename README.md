@@ -1,16 +1,75 @@
-# React + Vite
+# Customer Segmentation Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern digital banking dashboard that categorizes prospective customers based on satisfaction, banking needs, and access to financial services.
 
-Currently, two official plugins are available:
+## Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Customer Segmentation Dashboard](./screenshot/dashboard.png)
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project focuses on identifying and understanding different customer segments in a digital banking platform through an interactive and visually appealing interface.
 
-## Expanding the ESLint configuration
+## Customer Segments
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Satisfied:** Customers satisfied with their current banking products.
+- **Underserved:** Customers with banking access who are not satisfied with current services.
+- **Underbanked:** Customers with limited access to banking credit.
+- **Financially Underserved:** Customers with limited access to inclusive financial services.
+
+## Features
+
+- Modern and clean UI
+- Interactive customer segment cards
+- Horizontally scrollable customer cards
+- Smooth scrolling experience
+- Visual customer categorization
+- Responsive layout
+
+## Tech Stack
+
+- React.js
+- JavaScript
+- CSS
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd customer-segmentation-dashboard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```text
+customer-segmentation-dashboard/
+├── public/
+├── src/
+├── screenshots/
+│   └── dashboard.png
+├── index.html
+└── package.json
+```
+
+## Author
+
+Developed with ❤️ by [Your Name]
