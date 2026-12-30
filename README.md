@@ -72,4 +72,4 @@ customer-segmentation-dashboard/
 
 ## Author
 
-Developed with ❤️ by [NOOR-UL-SABA]
+Developed with ❤️ by NOOR-UL-SABA
